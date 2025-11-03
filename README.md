@@ -13,6 +13,9 @@ MonBondhu হলো বাংলাভাষী গ্রামীণ মান�
 **MonBondhu** is a Bengali-first community health web-app to support rural populations in Bangladesh. It enables daily mood and health check-ins, anonymous help requests, local community volunteer discovery, voice and AI-powered health tips, and privacy-preserving support for mental and maternal wellbeing—especially for women, youth, and children—in an easy, scalable, and secure digital platform.
 
 ---
+## HLD
+[Eraser Workspace Link](https://app.eraser.io/workspace/oNF3BtcKoEtNdX4i2tB6)
+
 ## API Specification Overview
 
 This project is designed with RESTful API standards. All endpoints follow predictable URLs and resource conventions.
